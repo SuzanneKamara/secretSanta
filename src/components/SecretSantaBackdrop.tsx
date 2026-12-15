@@ -32,7 +32,7 @@ function SecretSantaBackdrop({
       <GlassOrb placement={glassPlacement} />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-20 top-[61%] -z-10 size-52 rounded-full border border-white/80 bg-white/30 shadow-[inset_0_0_35px_rgba(255,255,255,0.9)] backdrop-blur-sm"
+        className="pointer-events-none absolute -left-20 top-[61%] -z-10 size-52 rounded-full border border-white/80 bg-[radial-gradient(circle_at_30%_25%,rgba(255,255,255,0.96),transparent_18%),radial-gradient(circle_at_70%_75%,rgba(188,220,232,0.34),transparent_48%),linear-gradient(145deg,rgba(255,255,255,0.62),rgba(213,232,237,0.2))] shadow-[inset_0_0_35px_rgba(255,255,255,0.9),inset_-14px_-18px_28px_rgba(188,220,232,0.18),0_18px_44px_rgba(255,255,255,0.4)] backdrop-blur-sm"
       />
     </>
   )

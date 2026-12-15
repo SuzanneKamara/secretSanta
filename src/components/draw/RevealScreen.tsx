@@ -63,12 +63,27 @@ function RevealScreen({ onClose, participant, recipient }: RevealScreenProps) {
               fill="none"
               viewBox="0 0 180 100"
             >
+              <defs>
+                <radialGradient cx="30%" cy="25%" id="reveal-orb-gradient" r="75%">
+                  <stop offset="0%" stopColor="#fff3ef" />
+                  <stop offset="38%" stopColor="#eab1a9" />
+                  <stop offset="100%" stopColor="#8f281f" />
+                </radialGradient>
+              </defs>
               <path
                 d="M90 50C60 10 16 6 22 36c3 15 34 12 68 14-34 2-65-1-68 14-6 30 38 26 68-14 30 40 74 44 68 14-3-15-34-12-68-14 34-2 65 1 68-14 6-30-38-26-68 14Z"
                 stroke="#ad382c"
                 strokeWidth="2"
               />
-              <circle cx="90" cy="50" r="3" fill="#ad382c" />
+              <circle
+                cx="90"
+                cy="50"
+                fill="url(#reveal-orb-gradient)"
+                r="4"
+                stroke="rgba(255,255,255,0.8)"
+                strokeWidth="0.8"
+              />
+              <circle cx="89" cy="49" fill="white" opacity="0.9" r="1" />
             </svg>
 
             <div className="absolute inset-x-7 bottom-[16%] z-10 text-left sm:inset-x-10">

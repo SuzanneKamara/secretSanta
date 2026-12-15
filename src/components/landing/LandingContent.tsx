@@ -9,7 +9,10 @@ function LandingContent({ onConfigure }: LandingContentProps) {
   return (
     <div className="mx-auto flex min-h-screen w-full max-w-[768px] flex-col px-6 pb-10 pt-10 sm:px-12 sm:pt-14">
       <div className="landing-date relative z-10 inline-flex w-fit items-center gap-2 self-start rounded-full border border-white/85 bg-white/45 px-5 py-2.5 text-sm font-medium tracking-wide text-[#51413b] shadow-sm backdrop-blur-sm sm:text-base">
-        <span aria-hidden="true" className="size-1.5 rounded-full bg-[#a9362b]" />
+        <span
+          aria-hidden="true"
+          className="size-1.5 rounded-full border border-white/70 bg-[radial-gradient(circle_at_30%_25%,#fff_0%,#f3c6be_35%,#a9362b_100%)] shadow-[0_0_8px_rgba(169,54,43,0.42),inset_0_0_2px_rgba(255,255,255,0.9)]"
+        />
         24 décembre · Édition 2026
       </div>
 
